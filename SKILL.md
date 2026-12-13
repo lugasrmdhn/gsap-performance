@@ -77,3 +77,9 @@ document.querySelector("#container").addEventListener("mousemove", (e) => {
 - ❌ Set **will-change** or **force3D** on every element “just in case”; use for elements that are actually animating.
 - ❌ Create hundreds of overlapping tweens or ScrollTriggers without testing on low-end devices.
 - ❌ Ignore cleanup; stray tweens and ScrollTriggers keep running and can hurt performance and correctness.
+
+## House adaptation — how lugas works
+
+- **Performance claims must be observed, not reasoned.** "60fps" is declared only after playing/scrolling the real page's heaviest animation and watching for jank (or measuring, where tooling exists) — never from the property choices alone.
+- Test the worst case on the page (longest list, biggest pinned section), not a toy demo; if it janks, apply this skill's fixes and re-check the same spot.
+- Report briefly in casual Indonesian: what was measured/watched, what was changed, what it felt like after.
